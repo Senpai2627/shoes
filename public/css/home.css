@@ -1,0 +1,155 @@
+
+        /* Minimalist adjustments */
+       
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff; /* Pure white background */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: #333333; /* Soft dark grey for text */
+    line-height: 1.6; /* Improved readability for body text */
+}
+
+ .transparent-img {
+            /* This class is now primarily for product images in sections below the header */
+            opacity: 0.9; /* Slight transparency for images */
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        /* Specific style for the combined header/hero background image */
+        .header-hero-background {
+            background-image: url('https://img.businessoffashion.com/resizer/v2/XGGICGPQRRBQ7EJMZKWMVB7RJY.jpg?auth=4d3b3590138c326bdf9b4963702b57c80fa02f706db65c88a90bb0a81cb13fd6&width=1024'); /* Stylish Sneakers image */
+            background-size: cover;
+            background-position: center;
+            position: relative; /* Needed for absolute positioning of overlay */
+        }
+
+        /* Overlay for text readability on the background image */
+        .header-hero-background::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.4); /* Dark overlay with 40% opacity */
+            z-index: 0; /* Ensure overlay is behind content but over background image */
+        }
+
+        /* Ensure all content within the combined header is above the overlay */
+        .header-hero-content > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Make navigation transparent when part of the hero section */
+        .header-hero-background nav {
+            background-color: transparent;
+            border-bottom: none; /* Remove bottom border */
+            box-shadow: none; /* Remove shadow */
+        }
+
+        /* Adjust navigation links/buttons for visibility on dark background */
+        .header-hero-background nav a,
+        .header-hero-background nav button {
+            color: #ffffff; /* White text for contrast */
+            /* Add hover effects if desired, e.g., hover:text-gray-200 */
+        }
+        .header-hero-background nav a:hover,
+        .header-hero-background nav button:hover {
+            color: #e5e7eb; /* Lighter white on hover */
+        }
+/* Minimalist shadow effects - very subtle */
+/* These shadows are designed to add depth without being distracting */
+.shadow-lg {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.shadow-xl {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+}
+
+.shadow-2xl {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.03);
+}
+
+/* Subtle hover effect for buttons */
+/* Provides visual feedback without being overly animated */
+button {
+    cursor: pointer; /* Indicate interactivity */
+}
+
+button:hover {
+    transform: translateY(-1px); /* Less dramatic lift */
+    transition: transform 0.15s ease-in-out, background-color 0.15s ease-in-out; /* Faster, smoother transition for both transform and background */
+}
+
+/* More subtle hover effect for product cards */
+/* A gentle lift and shadow change to highlight interaction */
+.transform.hover\\:shadow-lg:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04); /* Use a slightly stronger shadow on hover */
+    transform: translateY(-3px); /* Gentle lift */
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* Specific styling for images within product cards to ensure clean look */
+/* Ensures images are well-contained and maintain aspect ratio */
+.product-card img {
+    padding: 1rem; /* Add some padding around the image inside the card */
+    object-fit: contain; /* Ensure the whole image is visible without cropping */
+    width: 100%; /* Ensure image takes full width of its container */
+    height: 100%; /* Ensure image takes full height of its container */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+    /* Adjustments for navigation on smaller screens */
+    nav .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav .space-x-8 {
+        margin-top: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem 1rem; /* Adjust gap for wrapped items */
+    }
+    nav .flex.items-center.space-x-6 {
+        margin-top: 1rem;
+    }
+
+    /* Hero section adjustments */
+    header .container {
+        flex-direction: column-reverse; /* Image above text on mobile */
+    }
+    header .md\:w-1\/2 {
+        width: 100%;
+        text-align: center;
+    }
+    header img {
+        margin-bottom: 2rem;
+    }
+
+    /* Section headings */
+    h2 {
+        font-size: 2.5rem; /* Slightly smaller font for mobile headings */
+    }
+}
+
+/* Note on Image Transparency:
+  The term "transparent" for images usually refers to the image's background
+  being transparent (e.g., a PNG with no background). If the uploaded images
+  have solid backgrounds (like JPGs), CSS cannot make that background transparent
+  without affecting the entire image's opacity.
+
+  If you want true background transparency, you would need to use an image
+  editing tool (like Photoshop, GIMP, or an online background remover)
+  to remove the background from your images and save them as PNG files
+  with alpha channels before uploading them.
+*/

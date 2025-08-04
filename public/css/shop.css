@@ -1,0 +1,19 @@
+/*
+  shop.css
+
+  This file contains minimal custom styles for the Shop page.
+  Most styling is handled by Tailwind CSS classes in the HTML for consistency.
+*/
+
+/* Smooth scrolling for a better user experience */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base body styling */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Using a very light gray is often easier on the eyes than pure white */
+    background-color: #f9fafb; /* This corresponds to Tailwind's `bg-gray-50` */
+    color: #1f2937; /* Corresponds to `text-gray-800` */
+}

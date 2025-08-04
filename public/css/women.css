@@ -1,0 +1,16 @@
+/*
+  app.css
+
+  This file contains minimal, shared custom styles for the website.
+  Most styling is handled by Tailwind CSS classes in the HTML.
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9fafb; /* Corresponds to Tailwind's `bg-gray-50` */
+    color: #1f2937; /* Corresponds to `text-gray-800` */
+}
